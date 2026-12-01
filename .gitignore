@@ -1,0 +1,22 @@
+# Virtual environments & kernels
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Data & local artifacts (keep model.pkl only if within GitHub file size limits; 1.62 MB is fine)
+data/
+*.npz
+*.csv
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
